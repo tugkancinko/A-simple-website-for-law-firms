@@ -1,4 +1,5 @@
-# Lawyer Website
+# A-simple-website-for-law-firms
+A simple website for law firms
 
 This is a simple ASP.NET Core web application for a lawyer website.
 
